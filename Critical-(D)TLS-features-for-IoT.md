@@ -297,11 +297,11 @@ TO BE DONE or maybe should be merge in same table ☝ with 2 columns
 The main new references is [draft-ietf-uta-tls13-iot-profile-09](https://www.ietf.org/archive/id/draft-ietf-uta-tls13-iot-profile-09.html) : TLS/DTLS 1.3 Profiles for the Internet of Things.
 
 
-## Community Top Priority list
+## Community Most Needed Feature
 
 The idea is to collect Java IoT community needs we start by a most needed feature by project list. (From most needed to least needed) Maybe we can find a better way to collect and present data ?
 
-**[Leshan](https://github.com/eclipse-leshan/leshan) most needed features : **
+**[Leshan](https://github.com/eclipse-leshan/leshan) most needed features :**
 
 1. Pre-Shared Key (PSK) authentication 
 2. Raw Public Key (RPK) authentication
