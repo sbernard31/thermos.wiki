@@ -1,7 +1,7 @@
 
 This page aims to list Critical (D)TLS features for IoT.
 
-You can discuss about this page using [this issue]().
+You can discuss about this page using [this issue](https://github.com/sbernard31/thermos/issues/1).
 
 ## (D)TLS 1.2
 
