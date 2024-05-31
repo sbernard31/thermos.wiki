@@ -15,38 +15,41 @@ You can discuss about this page using [this issue](https://github.com/sbernard31
 
 List of features came from this [wiki page](https://github.com/sbernard31/thermos/wiki/Critical-(D)TLS-features-for-IoT).
 
-| Features for DTLS 1.2                     | SunJSSE Provider            | Bouncy Castle   | Scandium                                  | Concrypt        | MbedTLS (binding)    |
-|-------------------------------------------|-----------------------------|-----------------|-------------------------------------------|-----------------|-----------------|
-| Pre-Shared Key (PSK) authentication       | :x:                         | :grey_question: | :heavy_check_mark:                        | :grey_question: | :grey_question: |
-| Raw Public Key (RPK) authentication       | :x:                         | :grey_question: | :heavy_check_mark:                        | :grey_question: | :grey_question: |
-| Certificate-based (X509) authentication   | :heavy_check_mark:          | :grey_question: | :heavy_check_mark:                        | :grey_question: | :grey_question: |
-| Connection ID                             | :x:                         | :grey_question: | :heavy_check_mark:                        | :grey_question: | :grey_question: |
-| AES_128_CCM_8 Cipher                      | :x:                         | :grey_question: | :heavy_check_mark:                        | :grey_question: | :grey_question: |
-| Session Resumption                        | :grey_question:             | :grey_question: | :heavy_check_mark:                        | :grey_question: | :grey_question: |
-| "cached_info" extension - RFC7924         | :question:                  | :grey_question: | :grey_question:                           | :grey_question: | :grey_question: |
-| Disable Renegotiation (or not implemented) | :warning: only at JVM level | :grey_question: | :heavy_check_mark: (not implemented)      | :grey_question: | :grey_question: |
-| Disable Compression (or not implemented)   | :grey_question:             | :grey_question: | :heavy_check_mark: (not implemented)      | :grey_question: | :grey_question: |
-| Maximum Fragment Length Negotiation       | :grey_question:             | :grey_question: | :grey_question:                           | :grey_question: | :grey_question: |
-| Server Name Indication (SNI)              | :grey_question:             | :grey_question: | :heavy_check_mark:                        | :grey_question: | :grey_question: |
-| Keep-Alive                                | :grey_question:             | :grey_question: | :grey_question:                           | :grey_question: | :grey_question: |
-| Cluster Friendly                          | :grey_question:             | :grey_question: | :heavy_minus_sign: (shared session store) | :grey_question: | :grey_question: |
+| Features for DTLS 1.2                      | SunJSSE Provider            | Bouncy Castle                                     | Scandium                                  | Concrypt        | MbedTLS (binding) |
+|--------------------------------------------|-----------------------------|---------------------------------------------------|-------------------------------------------|-----------------|-------------------|
+| Pre-Shared Key (PSK) authentication        | :x:                         | :heavy_check_mark: (but not through JSSEProvider) | :heavy_check_mark:                        | :grey_question: | :grey_question:   |
+| Raw Public Key (RPK) authentication        | :x:                         | :heavy_check_mark: (not sure)                     | :heavy_check_mark:                        | :grey_question: | :grey_question:   |
+| Certificate-based (X509) authentication    | :heavy_check_mark:          | :heavy_check_mark:                                | :heavy_check_mark:                        | :grey_question: | :grey_question:   |
+| Connection ID                              | :x:                         | :x:                                               | :heavy_check_mark:                        | :grey_question: | :grey_question:   |
+| AES_128_CCM_8 Cipher                       | :x:                         | :heavy_check_mark: (not sure)                     | :heavy_check_mark:                        | :grey_question: | :grey_question:   |
+| Session Resumption                         | :grey_question:             | :grey_question:                                   | :heavy_check_mark:                        | :grey_question: | :grey_question:   |
+| "cached_info" extension - RFC7924          | :question:                  | :grey_question:                                   | :grey_question:                           | :grey_question: | :grey_question:   |
+| Disable Renegotiation (or not implemented) | :warning: only at JVM level | :grey_question:                                   | :heavy_check_mark: (not implemented)      | :grey_question: | :grey_question:   |
+| Disable Compression (or not implemented)   | :grey_question:             | :grey_question:                                   | :heavy_check_mark: (not implemented)      | :grey_question: | :grey_question:   |
+| Maximum Fragment Length Negotiation        | :grey_question:             | :grey_question:                                   | :grey_question:                           | :grey_question: | :grey_question:   |
+| Server Name Indication (SNI)               | :grey_question:             | :grey_question:                                   | :heavy_check_mark:                        | :grey_question: | :grey_question:   |
+| Keep-Alive                                 | :grey_question:             | :grey_question:                                   | :grey_question:                           | :grey_question: | :grey_question:   |
+| Cluster Friendly                           | :grey_question:             | :grey_question:                                   | :heavy_minus_sign: (shared session store) | :grey_question: | :grey_question:   |
 
 
-| Features for TLS 1.2                      | SunJSSE Provider            | Bouncy Castle   | Scandium | Concrypt        | MbedTLS  (binding)        |
-|-------------------------------------------|-----------------------------|-----------------|----------|-----------------|-----------------|
-| Pre-Shared Key (PSK) authentication       | :x:                         | :grey_question: | :x:      | :grey_question: | :grey_question: |
-| Raw Public Key (RPK) authentication       | :x:                         | :grey_question: | :x:      | :grey_question: | :grey_question: |
-| Certificate-based (X509) authentication   | :heavy_check_mark:          | :grey_question: | :x:      | :grey_question: | :grey_question: |
-| Connection ID                             | :x:                         | :grey_question: | :x:      | :grey_question: | :grey_question: |
-| AES_128_CCM_8 Cipher                      | :x:                         | :grey_question: | :x:      | :grey_question: | :grey_question: |
-| Session Resumption                        | :grey_question:             | :grey_question: | :x:      | :grey_question: | :grey_question: |
-| "cached_info" extension - RFC7924         | :question:                  | :grey_question: | :x:      | :grey_question: | :grey_question: |
-| Disable Renegotiation (or not implemented) | :warning: only at JVM level | :grey_question: | :x:      | :grey_question: | :grey_question: |
-| Disable Compression (or not implemented)   | :grey_question:             | :grey_question: | :x:      | :grey_question: | :grey_question: |
-| Maximum Fragment Length Negotiation       | :grey_question:             | :grey_question: | :x:      | :grey_question: | :grey_question: |
-| Server Name Indication (SNI)              | :grey_question:             | :grey_question: | :x:      | :grey_question: | :grey_question: |
-| Keep-Alive                                | :grey_question:             | :grey_question: | :x:      | :grey_question: | :grey_question: |
-| Cluster Friendly                          | :grey_question:             | :grey_question: | :x:      | :grey_question: | :grey_question: |
+
+| Features for TLS 1.2                       | SunJSSE Provider            | Bouncy Castle                                     | Scandium | Concrypt        | MbedTLS  (binding) |
+|--------------------------------------------|-----------------------------|---------------------------------------------------|----------|-----------------|--------------------|
+| Pre-Shared Key (PSK) authentication        | :x:                         | :heavy_check_mark: (but not through JSSEProvider) | :x:      | :grey_question: | :grey_question:    |
+| Raw Public Key (RPK) authentication        | :x:                         | :heavy_check_mark: (not sure)                     | :x:      | :grey_question: | :grey_question:    |
+| Certificate-based (X509) authentication    | :heavy_check_mark:          | :heavy_check_mark:                                | :x:      | :grey_question: | :grey_question:    |
+| Connection ID                              | :x:                         | :x:                                               | :x:      | :grey_question: | :grey_question:    |
+| AES_128_CCM_8 Cipher                       | :x:                         | :heavy_check_mark: (not sure)                     | :x:      | :grey_question: | :grey_question:    |
+| Session Resumption                         | :grey_question:             | :grey_question:                                   | :x:      | :grey_question: | :grey_question:    |
+| "cached_info" extension - RFC7924          | :question:                  | :grey_question:                                   | :x:      | :grey_question: | :grey_question:    |
+| Disable Renegotiation (or not implemented) | :warning: only at JVM level | :grey_question:                                   | :x:      | :grey_question: | :grey_question:    |
+| Disable Compression (or not implemented)   | :grey_question:             | :grey_question:                                   | :x:      | :grey_question: | :grey_question:    |
+| Maximum Fragment Length Negotiation        | :grey_question:             | :grey_question:                                   | :x:      | :grey_question: | :grey_question:    |
+| Server Name Indication (SNI)               | :grey_question:             | :grey_question:                                   | :x:      | :grey_question: | :grey_question:    |
+| Keep-Alive                                 | :grey_question:             | :grey_question:                                   | :x:      | :grey_question: | :grey_question:    |
+| Cluster Friendly                           | :grey_question:             | :grey_question:                                   | :x:      | :grey_question: | :grey_question:    |
+
+
 
 ## Pro/Con
 
@@ -80,6 +83,7 @@ List of features came from this [wiki page](https://github.com/sbernard31/thermo
           <li> Well-maintained by security for long time with decades of provenance and a solid history of managing CVEs</li>
           <li> Future-proof </li>
           <li> Pure Java </li>
+          <li> a subset is FIPS-certified  </li>
         </ul>
         </td>
         <td>
@@ -141,22 +145,3 @@ List of features came from this [wiki page](https://github.com/sbernard31/thermo
         </td>
     </tr>
 </table>
-
-## Sources 
-
-**SunJSSE provider :**
- - TBD 
-
-**Bouncy Castle for Java :**
- - TBD
- 
-**Scandium :**
- - TBD
- 
-**Concrypt :**
- - TBD
- 
-**MbedTLS :**
- - TBD
-
-
