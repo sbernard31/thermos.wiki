@@ -88,7 +88,7 @@ List of features came from this [wiki page](https://github.com/sbernard31/thermo
         </td>
         <td>
         <ul>
-          <li> Very difficult to get answer from github repository </li>
+          <li> Difficult to get answer from github repository </li>
         </ul>
         </td>
     </tr>
@@ -121,7 +121,7 @@ List of features came from this [wiki page](https://github.com/sbernard31/thermo
         <ul>
           <li> Native binding of borring SSL (not pure java) </li>
           <li> Not sure it support DTLS </li>
-          <li> Does not answer to question on github repository </li>
+          <li> Hard to get answer to question on github repository </li>
           <li> Not sure it is really active </li>
         </ul>
         </td>
