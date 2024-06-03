@@ -84,11 +84,13 @@ List of features came from this [wiki page](https://github.com/sbernard31/thermo
           <li> Future-proof </li>
           <li> Pure Java </li>
           <li> a subset is FIPS-certified  </li>
+          <li> Provide a JSSE provider (but not for all features)  </li>
         </ul>
         </td>
         <td>
         <ul>
           <li> Difficult to get answer from github repository </li>
+          <li> Missing critical feature for IoT
         </ul>
         </td>
     </tr>
@@ -106,6 +108,7 @@ List of features came from this [wiki page](https://github.com/sbernard31/thermo
           <li> DTLS 1.2 only </li>
           <li> No plan for new big feature (e.g. support of TLS or  DTLS 1.3) </li>
           <li> Not so future proof (maintain by only 1 maintainer on its free time)</li>
+          <li> No JSSE provider  </li>
         </ul>
         </td>
     </tr>
@@ -115,6 +118,7 @@ List of features came from this [wiki page](https://github.com/sbernard31/thermo
         <ul>
           <li> Supported by Google </li>
           <li> Based on JSSE API </li>
+          <li> Provide a JSSE provider </li>
         </ul>
         </td>
         <td>
@@ -141,6 +145,7 @@ List of features came from this [wiki page](https://github.com/sbernard31/thermo
           <li> No official Java Binding (the current one is maintained by small team which maintains java-coap) </li>
           <li> All supported feature of MbedTls are not available in Java Binding </li>
           <li> Not really future-proof (for the java Binding) </li>
+          <li> No JSSE provider </li>
         </ul>
         </td>
     </tr>
