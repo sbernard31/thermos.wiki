@@ -233,7 +233,7 @@ CID is key feature to limit handshake in dynamic IP environment. (and could also
  <td></td>
  <td>
   <ul>
-  <li>:warning: It seems deprecated by [RFC8449 - Record Size Limit Extension for TLS](https://www.rfc-editor.org/rfc/rfc8449)</li>
+  <li>:warning: It seems <strong>deprecated by </strong> <a href="https://www.rfc-editor.org/rfc/rfc8449">RFC8449 - Record Size Limit Extension for TLS</a></li>
   <li>Mandatory for DTLS/TLS Profiles for the IoT</li>
   </ul>
  </td>
