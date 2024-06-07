@@ -221,7 +221,7 @@ CID is key feature to limit handshake in dynamic IP environment. (and could also
 
 </tr>
 <tr>
- <td>Maximum Fragment Length Negotiation</td>
+ <td>Maximum Fragment Length Negotiation </td>
  <td>
   <p style="font-style:italic">
 "This is a very useful extension that allows the client to indicate to the server how much maximum memory buffers it uses for incoming messages.  Ultimately, the main benefit of this extension is to allow client implementations to lower their RAM requirements since the client does not need to accept packets of large size (such as 16K packets as required by plain TLS/DTLS)."
@@ -233,6 +233,7 @@ CID is key feature to limit handshake in dynamic IP environment. (and could also
  <td></td>
  <td>
   <ul>
+  <li>:warning: It seems deprecated by [RFC8449 - Record Size Limit Extension for TLS](https://www.rfc-editor.org/rfc/rfc8449)</li>
   <li>Mandatory for DTLS/TLS Profiles for the IoT</li>
   </ul>
  </td>
