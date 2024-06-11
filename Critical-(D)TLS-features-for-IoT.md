@@ -302,19 +302,18 @@ The main new references is [draft-ietf-uta-tls13-iot-profile-09](https://www.iet
 
 The idea is to collect Java IoT community needs we start by a most needed feature by project list. (From most needed to least needed) Maybe we can find a better way to collect and present data ?
 
-**[Leshan](https://github.com/eclipse-leshan/leshan) most needed features :**
-
-1. Pre-Shared Key (PSK) authentication 
-2. Raw Public Key (RPK) authentication
-3. Certificate-based (X509) authentication
-4. AES_128_CCM_8 Cipher
-5. Connection ID
-6. Session Resumption
-7. Cluster Friendly
-8. Server Name Indication (SNI)
-9. Disable Renegotiation
-10. Disable Compression
-11. "cached_info" extension - RFC7924
-12. Maximum Fragment Length Negotiation
-13. Keep-Alive
-
+|                                            | Leshan |
+|--------------------------------------------|--------|
+| Pre-Shared Key (PSK) authentication        | ➕➕➕    |
+| Raw Public Key (RPK) authentication        | ➕➕     |
+| Certificate-based (X509) authentication    | ➕➕➕    |
+| Connection ID                              | ➕➕     |
+| AES_128_CCM_8 Cipher                       | ➕➕     |
+| Session Resumption                         | ➕➕     |
+| "cached_info" extension - RFC7924          | ❔      |
+| Disable Renegotiation (or not implemented) | ➕      |
+| Disable Compression (or not implemented)   | ➕      |
+| Maximum Fragment Length Negotiation        | ❔      |
+| Server Name Indication (SNI)               | ➕      |
+| Keep-Alive                                 | ➖      |
+| Cluster Friendly                           | ➕➕     |
